@@ -1,0 +1,14 @@
+{
+  "source": "deck.json",
+  "export": "deck.pptx",
+  "preview": null,
+  "preview_status": "not_rendered",
+  "preview_note": "纯标准库版未调用外部 Office 渲染器；pptx 结构可打开、编辑，平台可用 office 渲染器导出 PDF/PNG 预览。",
+  "fonts": {
+    "latin": "Calibri",
+    "ea": "等线"
+  },
+  "template": "内置 16:9 空白版式（主题继承）",
+  "slides_written": 9,
+  "bytes": 16206
+}
